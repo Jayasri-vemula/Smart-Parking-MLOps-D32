@@ -1,0 +1,5 @@
+Model,Condition,Accuracy,Precision,Recall,F1 Score
+V1,Regular,1.0,1.0,1.0,1.0
+V1,Festival,0.9,1.0,0.5714285714285714,0.7272727272727273
+V2,Regular,1.0,1.0,1.0,1.0
+V2,Festival,1.0,1.0,1.0,1.0

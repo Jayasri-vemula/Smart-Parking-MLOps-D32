@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+*.log
+mlruns/
+# Keep mlflow.db in the repository only if you want to retain local tracking metadata.
